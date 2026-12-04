@@ -13,10 +13,3 @@ We are working on Project Proposal 1: Physics-informed neural networks (PINNs). 
    - Compare different physics loss weights and ways to enforce initial conditions.
 3. Build a PINN for another equation and compare its predictions with a reference solution. We have not chosen the equation yet.
 
-## Status
-
-The project is in the setup stage. Code, experiments, and results will be added as we go.
-
-## Setup
-
-Installation instructions and dependencies will be added when the code is ready.
